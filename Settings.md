@@ -1,4 +1,3 @@
-# Settings
 
 Use this setting in a `.rufo` file. Each configuration is a call with one argument. For example:
 
