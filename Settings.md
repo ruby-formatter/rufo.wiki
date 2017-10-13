@@ -7,6 +7,12 @@ indent_size 2
 spaces_inside_hash_brace :match
 ```
 
+## :warning: Settings are going away! :warning: 
+
+The settings described below will be removed from future versions of rufo :skull: 
+
+See https://github.com/ruby-formatter/rufo/issues/2 for more context!
+
 ## Table of contents
 
 - [align_case_when](#align_case_when)
