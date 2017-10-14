@@ -18,7 +18,6 @@ See https://github.com/ruby-formatter/rufo/issues/2 for more context!
 - [align_case_when](#align_case_when)
 - [align_chained_calls](#align_chained_calls)
 - [double_newline_inside_type](#double_newline_inside_type)
-- [indent_size](#indent_size)
 - [parens_in_def](#parens_in_def)
 - [spaces_around_binary](#spaces_around_binary)
 - [spaces_inside_hash_brace](#spaces_inside_hash_brace)
@@ -117,10 +116,6 @@ end
 ```
 
 With `:dynamic` it won't modify it.
-
-### indent_size
-
-Sets the indent size. Default: 2
 
 ### parens_in_def
 
