@@ -121,8 +121,8 @@ With `:dynamic` it won't modify it.
 
 Use parentheses in defs?
 
-- `:dynamic`: (default) don't modify existing methods parentheses choice
-- `:yes`: always use parentheses (add them if they are not there)
+- `:dynamic`: don't modify existing methods parentheses choice
+- `:yes`: (default) always use parentheses (add them if they are not there)
 
 Given this code:
 
