@@ -20,9 +20,7 @@ See https://github.com/ruby-formatter/rufo/issues/2 for more context!
 - [double_newline_inside_type](#double_newline_inside_type)
 - [parens_in_def](#parens_in_def)
 - [spaces_around_binary](#spaces_around_binary)
-- [spaces_inside_hash_brace](#spaces_inside_hash_brace)
 - [trailing_commas](#trailing_commas)
-- [visibility_indent](#visibility_indent)
 
 ### align_case_when
 
