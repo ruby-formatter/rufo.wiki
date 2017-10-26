@@ -209,7 +209,6 @@ With `:dynamic`, any of the above choices is fine, and any amount of space (or z
 
 Use trailing commas in array and hash literals, and keyword arguments?
 
-- `:dynamic`: (default) if there's a trailing comma, keep it. Otherwise, don't remove it
 - `:always`: always put a trailing comma
 - `:never`: never put a trailing comma
 
@@ -313,8 +312,6 @@ foo(
   y: 2
 )
 ```
-
-With `:dynamic` it won't modify it.
 
 ### visibility_indent
 
