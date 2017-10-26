@@ -22,7 +22,7 @@ See https://github.com/ruby-formatter/rufo/issues/2 for more context!
 - [spaces_around_binary](#spaces_around_binary)
 - [trailing_commas](#trailing_commas)
 
-### align_case_when
+## align_case_when
 
 Align successive case when?
 
@@ -49,7 +49,7 @@ end
 
 With `false` it won't modify it.
 
-### align_chained_calls
+## align_chained_calls
 
 Align chained calls to the dot?
 
@@ -80,7 +80,7 @@ With `false` it won't modify it.
 
 Note that with `false` it will keep it aligned to the dot if it's already like that.
 
-### double_newline_inside_type
+## double_newline_inside_type
 
 Allow an empty line inside a type declaration?
 
@@ -115,7 +115,7 @@ end
 
 With `:dynamic` it won't modify it.
 
-### parens_in_def
+## parens_in_def
 
 Use parentheses in defs?
 
@@ -144,7 +144,7 @@ end
 
 With `:dynamic` it won't modify it.
 
-### spaces_around_binary
+## spaces_around_binary
 
 How to format spaces around a binary operator?
 
@@ -175,37 +175,7 @@ before the operator, a space is added after it.
 
 With `:dynamic` it won't modify it.
 
-### spaces_inside_hash_brace
-
-Allow spaces inside hash braces?
-
-- `:dynamic`: (default) if there's a space, keep it. Otherwise don't add it.
-- `:always`: always add a space
-- `:never`: never add a space
-- `:match`: if there's a leading space, keep it (just one) and match the closing brace with one space before it
-
-With `:always`, hashes will look like this:
-
-```ruby
-{ :foo => 1, :bar => 2 }
-```
-
-With `:never`, hashes will look like this:
-
-```ruby
-{:foo => 1, :bar => 2}
-```
-
-With `:match`, hashes will look like any of these:
-
-```ruby
-{ :foo => 1, :bar => 2 }
-{:foo => 1, :bar => 2}
-```
-
-With `:dynamic`, any of the above choices is fine, and any amount of space (or zero) is preserved.
-
-### trailing_commas
+## trailing_commas
 
 Use trailing commas in array and hash literals, and keyword arguments?
 
@@ -312,127 +282,3 @@ foo(
   y: 2
 )
 ```
-
-### visibility_indent
-
-How to indent code after a visibility method (`public`, `protected`, `private`)?
-
-- `:dynamic`: (default) keep the current code's choice according to the first expression that follows
-- `:indent`: indent code after the visibility method
-- `:align`: align code at the same column as the visibility method
-
-Given this code:
-
-```ruby
-class Foo
-  private
-
-  def foo
-  end
-
-    def bar
-    end
-end
-
-class Bar
-  private
-
-    def foo
-    end
-
-  def bar
-  end
-end
-```
-
-With `:dynamic`, the formatter will change it to:
-
-```ruby
-class Foo
-  private
-
-  def foo
-  end
-
-  def bar
-  end
-end
-
-class Bar
-  private
-
-    def foo
-    end
-
-    def bar
-    end
-end
-```
-
-Note that the formatter unified the indentation choice according to the first
-expression. It makes no sense to keep two choices together inside a same type
-declaration.
-
-With `:align`, the formatter will change it to:
-
-```ruby
-class Foo
-  private
-
-  def foo
-  end
-
-  def bar
-  end
-end
-
-class Bar
-  private
-
-  def foo
-  end
-
-  def bar
-  end
-end
-```
-
-With `:indent`, the formatter will change it to:
-
-```ruby
-class Foo
-  private
-
-  def foo
-  end
-
-    def bar
-    end
-end
-
-class Bar
-  private
-
-    def foo
-    end
-
-    def bar
-    end
-end
-```
-
-**NOTE:** There's another commonly used indentation style which is `:dedent`:
-
-```ruby
-class Foo
-  def foo
-  end
-
-private
-
-  def bar
-  end
-end
-```
-
-Rufo currently doesn't support it, but in the future it might.
