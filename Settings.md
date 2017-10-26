@@ -3,8 +3,8 @@ Use this setting in a `.rufo` file. Each configuration is a call with one argume
 
 ```ruby
 # .rufo
-indent_size 2
-spaces_inside_hash_brace :match
+trailing_commas :never
+parens_in_def :dynamic
 ```
 
 ## :warning: Settings are going away! :warning: 
@@ -22,7 +22,7 @@ See https://github.com/ruby-formatter/rufo/issues/2 for more context!
 - [spaces_around_binary](#spaces_around_binary)
 - [trailing_commas](#trailing_commas)
 
-## align_case_when
+### align_case_when
 
 Align successive case when?
 
@@ -49,7 +49,7 @@ end
 
 With `false` it won't modify it.
 
-## align_chained_calls
+### align_chained_calls
 
 Align chained calls to the dot?
 
@@ -80,7 +80,7 @@ With `false` it won't modify it.
 
 Note that with `false` it will keep it aligned to the dot if it's already like that.
 
-## double_newline_inside_type
+### double_newline_inside_type
 
 Allow an empty line inside a type declaration?
 
@@ -115,12 +115,12 @@ end
 
 With `:dynamic` it won't modify it.
 
-## parens_in_def
+### parens_in_def
 
 Use parentheses in defs?
 
-- `:dynamic`: don't modify existing methods parentheses choice
 - `:yes`: (default) always use parentheses (add them if they are not there)
+- `:dynamic`: don't modify existing methods parentheses choice
 
 Given this code:
 
@@ -144,7 +144,7 @@ end
 
 With `:dynamic` it won't modify it.
 
-## spaces_around_binary
+### spaces_around_binary
 
 How to format spaces around a binary operator?
 
@@ -175,11 +175,11 @@ before the operator, a space is added after it.
 
 With `:dynamic` it won't modify it.
 
-## trailing_commas
+### trailing_commas
 
 Use trailing commas in array and hash literals, and keyword arguments?
 
-- `:always`: always put a trailing comma
+- `:always`: (default) always put a trailing comma
 - `:never`: never put a trailing comma
 
 Given this code:
